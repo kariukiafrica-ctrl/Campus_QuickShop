@@ -1,0 +1,30 @@
+<resources>
+    <string name="app_name">Campus QuickShop</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="full_name">Full Name</string>
+    <string name="phone_number">Phone Number</string>
+    <string name="delivery_location">Delivery Location</string>
+    <string name="confirm_order">Confirm Order</string>
+    <string name="add_to_cart">Add to Cart</string>
+    <string name="upload_product">Upload Product</string>
+    <string name="product_name">Product Name</string>
+    <string name="price">Price</string>
+    <string name="category">Category</string>
+    <string name="description">Description</string>
+    <string name="cart_empty">Your cart is empty</string>
+    <string name="total_amount">Total Amount</string>
+
+    <!-- Auth & Navigation -->
+    <string name="login">Login</string>
+    <string name="register">Register</string>
+    <string name="create_account">Create Account</string>
+    <string name="dont_have_account">Don\'t have an account? Register</string>
+    <string name="already_have_account">Already have an account? Login</string>
+
+    <!-- UI Labels -->
+    <string name="my_cart">My Cart</string>
+    <string name="checkout_info">Checkout Information</string>
+    <string name="order_summary">Order Summary</string>
+    <string name="add_new_product">Add New Product</string>
+</resources>

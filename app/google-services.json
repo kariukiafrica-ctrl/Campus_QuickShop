@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "792003170212",
+    "firebase_url": "https://campus-quickshop-default-rtdb.firebaseio.com",
+    "project_id": "campus-quickshop",
+    "storage_bucket": "campus-quickshop.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:792003170212:android:d12067029486d1315abb31",
+        "android_client_info": {
+          "package_name": "com.shop.campusquickshop"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB0oDNnRHT-tfFbh4feJDVq3OxS5qq8mfo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
